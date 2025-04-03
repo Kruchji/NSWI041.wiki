@@ -15,7 +15,9 @@ See the [list of all user stories](https://github.com/Kruchji/NSWI041/issues?q=i
 
 See the [list of all use cases](https://github.com/Kruchji/NSWI041/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22Use%20Case%22).
 
-### 
+### Establishing and Managing Rides
+
+See the [list of use cases related to establishing rides](https://github.com/Kruchji/NSWI041/issues?q=is%3Aissue%20state%3Aopen%20label%3A%22subdomain%3Aestablishing%20rides%22%20label%3A%22Use%20Case%22).
 
 ![Diagram image](https://raw.githubusercontent.com/Kruchji/NSWI041/refs/heads/main/documentation/uml/uml-usecase-diagram-establishing-and-managing-rides.svg)
 
