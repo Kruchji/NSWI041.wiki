@@ -30,3 +30,23 @@ See the [list of use cases related to managing rides](https://github.com/Kruchji
 ![Diagram image](https://raw.githubusercontent.com/Kruchji/NSWI041/refs/heads/main/documentation/uml/uml-usecase-diagram-managing-rides.svg)
 
 _(see the [source](https://github.com/Kruchji/NSWI041/blob/main/documentation/uml/uml-usecase-diagram-managing-rides.plantuml))_
+
+# Domain Model
+
+![Diagram image](https://raw.githubusercontent.com/Kruchji/NSWI041/refs/heads/main/documentation/uml/uml-class-diagram.svg)
+
+_(see the [source](https://github.com/Kruchji/NSWI041/blob/main/documentation/uml/uml-class-diagram.plantuml))_
+
+## Classes
+
+### Person
+
+A human being who wants to participate in hitchhiking.
+
+### Hitchhiker
+
+A person who travels to their destination using hitchhiking provided by drivers.
+
+### Driver
+
+A person who picks up hitchhikers going the same way using their vehicle.
