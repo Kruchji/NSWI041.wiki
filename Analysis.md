@@ -39,17 +39,17 @@ _(see the [source](https://github.com/Kruchji/NSWI041/blob/main/documentation/um
 
 ## Classes
 
-### Person
+### User
 
 A human being who wants to participate in hitchhiking.
 
 ### Hitchhiker
 
-A person who travels to their destination using hitchhiking provided by drivers.
+A user who travels to their destination using hitchhiking provided by drivers.
 
 ### Driver
 
-A person who picks up hitchhikers going the same way using their vehicle.
+A user  who picks up hitchhikers going the same way using their vehicle.
 
 ### Vehicle
 
@@ -62,3 +62,23 @@ An activity that driver gives to hitchhiker to take them closer to their destina
 ### Destination
 
 A place that hitchhiker or driver wants to get to.
+
+### Driver rating
+
+A score given by hitchhikers to a driver after a ride, representing the hitchhiker’s satisfaction with the driver.
+
+### Route
+
+A path from the user’s starting point to their destination, which can be used to match drivers' and hitchikers' paths.
+
+### Driver listing
+
+A list of drivers providing info for each, including their ratings.
+
+### Ride Request
+
+An entity representing a hitchhiker’s interest in joining a ride.
+
+### Preferences
+
+Settings expressed by a user that indicate their desired conditions or constraints for rides.
