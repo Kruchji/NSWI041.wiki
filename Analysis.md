@@ -50,3 +50,15 @@ A person who travels to their destination using hitchhiking provided by drivers.
 ### Driver
 
 A person who picks up hitchhikers going the same way using their vehicle.
+
+### Vehicle
+
+A vehicle driven by driver and having capacity for some number of hitchhikers.
+
+### Ride
+
+An activity that driver gives to hitchhiker to take them closer to their destination.
+
+### Destination
+
+A place that hitchhiker or driver wants to get to.
